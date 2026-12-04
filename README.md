@@ -1,7 +1,8 @@
 # In-Situ Dimensionless Feature Compression (`.ydz`) & Privacy-Preserving Optical Handshake
 
-[![DOI](https://zenodo.org)](https://doi.org)
-**Prior Work (320 km SMF-28):** [DOI: 10.5281/zenodo.24770806](https://doi.org) | **Taiwan Patent Pending:** `115149745`
+**Zenodo Archive:** [DOI: 10.5281/zenodo.24816537](https://doi.org) | 
+**Prior Work (320 km SMF-28):** [DOI: 10.5281/zenodo.24770806](https://doi.org) | 
+**Taiwan Patent Pending:** `115149745`
 
 > **Official Empirical Blind-Test Benchmark Suite (`seed=20261204`, $N=30$)**  
 > **Core Inventor:** JUN-SHENG YU | **Commercialization:** Prismatic and Intelligent Diffusion Tech CO., LTD.
